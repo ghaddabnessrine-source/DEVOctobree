@@ -7,11 +7,11 @@ const CartListItem = ({ cartItem }) => {
     const dispatch = useDispatch();
     
     const handleIncreaseQuantity = () => {
-        dispatch(increaseQuantity(cartItem.product.id));
+        dispatch(increaseQuantity({ productId: cartItem.product.id, size: cartItem.size }));
     };
     
     const handleDecreaseQuantity = () => {
-        dispatch(decreaseQuantity(cartItem.product.id));
+        dispatch(decreaseQuantity({ productId: cartItem.product.id, size: cartItem.size }));
     };
     
     return (

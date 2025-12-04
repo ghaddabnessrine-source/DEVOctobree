@@ -9,7 +9,7 @@ const ProductsScreen = ({ navigation }) => {
   const handlePress = (item) => {
 	// update product selected
 	dispatch(productsSlice.actions.setSelectedProduct(item.id));
-	navigation.navigate('Product Details');
+	navigation.navigate('Product Details', { productId: item.id });
   };
 
   const renderItem = ({ item }) => (

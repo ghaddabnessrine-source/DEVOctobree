@@ -39,7 +39,7 @@ const ShoppingCart = () => {
                     <FlatList
                         data={cartItems}
                         renderItem={({ item }) => <CartListItem cartItem={item} />}
-                        keyExtractor={(item) => item.product.id}
+                        keyExtractor={(item, index) => `${item.product.id}-${item.size}-${index}`}
                     />
                     <ShoppingCartTotals items={cartItems} />
                 </>
